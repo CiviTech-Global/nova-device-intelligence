@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08131c"><meta name="description" content="NOVA — an exploratory interface for mobile technology.">
+<title>NOVA / Device Intelligence</title><link rel="icon" href="assets/brand/sigil.svg"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div><div class="noise"></div>
+<div class="topline"><span><i class="live-dot"></i> SYSTEM ONLINE</span><span>DEVICE INTELLIGENCE / VOL. 01</span><span class="top-time" id="clock">00:00:00 UTC</span></div>
+<header class="nav">
+  <a class="brand" href="#"><img src="assets/brand/sigil.svg" alt=""><span>NOVA<span class="brand-slash">/</span></span></a>
+  <nav id="navLinks"><a class="selected" href="#explore">Explore</a><a href="#signals">Signals</a><a href="#compare">Compare</a><a href="#archive">Archive</a></nav>
+  <div class="nav-right"><button class="nav-search" id="focusSearch" aria-label="Focus search">⌕</button><button class="menu-toggle" id="menuToggle">☰</button><span class="nav-status"><i></i> LIVE INDEX</span></div>
+</header>
+<main>
+<section class="hero frame">
+  <div class="hero-grid"></div><div class="hero-copy reveal">
+    <div class="kicker"><span class="kicker-line"></span> BEYOND THE SPEC SHEET <span class="kicker-id">N° 001—A</span></div>
+    <h1>Technology<br>in a new <span class="gradient-word">dimension.</span></h1>
+    <p>A considered space to explore devices, decode specifications and find the technology that moves with you.</p>
+    <div class="hero-cta"><a class="primary-btn" href="#explore">ENTER THE INDEX <span>↗</span></a><a class="quiet-link" href="#signals">Discover the signal <span>↓</span></a></div>
+    <div class="hero-foot"><span>01 / DISCOVERY</span><span>CURATED HARDWARE INTELLIGENCE</span></div>
+  </div>
+  <div class="hero-visual reveal"><div class="visual-label label-top">FIG. 01 <span>NEURAL ORBIT</span></div><div class="orbit-wrap"><div class="orbit-halo"></div><img src="assets/visuals/orbital-core.svg" alt="Abstract orbital energy core" class="orbital-core"><div class="orbit-data data-one"><small>CORE FREQUENCY</small><b>120.00 <em>Hz</em></b></div><div class="orbit-data data-two"><small>FIELD STATUS</small><b><i class="live-dot"></i> STABLE</b></div><div class="orbit-node node-a"></div><div class="orbit-node node-b"></div></div><div class="visual-label label-bottom">SIGNAL INTEGRITY <b>99.8%</b></div></div>
+  <div class="hero-index">NOVA / 2026</div>
+</section>
+
+<section class="command-bar frame" id="explore">
+  <div class="command-title"><span class="command-icon">⌕</span><div><b>Find your next device</b><small>QUERY THE HARDWARE INDEX</small></div></div>
+  <div class="query-box"><span>⌘</span><input id="searchInput" type="search" placeholder="Search manufacturer, model or feature..." aria-label="Search devices"><button id="clearSearch" aria-label="Clear search">×</button></div>
+  <div class="query-meta"><span>POPULAR QUERIES</span><button class="query-chip" data-query="Huawei">HUAWEI</button><button class="query-chip" data-query="Honor">HONOR</button><button class="query-chip" data-query="Apple">APPLE</button></div>
+</section>
+
+<section class="section frame" id="signals">
+ <div class="section-head reveal"><div><div class="kicker"><span class="kicker-line"></span> THE SELECTED FREQUENCY</div><h2>Hardware <span class="gradient-word">signals.</span></h2></div><div class="head-aside">A SMALL, INTENTIONAL SELECTION<br><span>SCROLL TO EXPLORE ↓</span></div></div>
+ <div class="filter-line"><div class="filters"><button class="filter active" data-filter="all">ALL SIGNALS <span>04</span></button><button class="filter" data-filter="flagship">FLAGSHIP</button><button class="filter" data-filter="mid">MID-RANGE</button><button class="filter" data-filter="new">RECENT</button></div><span class="index-count" id="resultCount">INDEX / 04</span></div>
+ <div class="device-grid" id="deviceGrid">
+  <article class="device-card reveal" data-name="Huawei Mate 90 Air" data-brand="Huawei" data-tags="flagship new" data-id="mate">
+   <div class="card-visual cv-green"><div class="card-grid"></div><span class="card-number">01 / 04</span><span class="card-class">NEW FREQUENCY</span><img src="assets/products/41422-main_200_0.jpg" alt="Huawei Mate 90 Air" onerror="this.src='assets/visuals/orbital-core.svg'"><button class="inspect-btn" data-open="mate">INSPECT DEVICE <b>↗</b></button></div>
+   <div class="card-info"><div><span class="manufacturer">HUAWEI / SERIES</span><h3>Mate 90 Air</h3></div><span class="card-arrow">↗</span></div><div class="card-foot"><span>ULTRA-THIN / MOBILE</span><button data-compare="mate">＋ ADD TO COMPARE</button></div>
+  </article>
+  <article class="device-card reveal" data-name="Honor 700" data-brand="Honor" data-tags="mid new" data-id="honor">
+   <div class="card-visual cv-violet"><div class="card-grid"></div><span class="card-number">02 / 04</span><span class="card-class">EDITORIAL SIGNAL</span><img src="assets/products/41418-main_100_0.jpg" alt="Honor 700" onerror="this.src='assets/visuals/orbital-core.svg'"><button class="inspect-btn" data-open="honor">INSPECT DEVICE <b>↗</b></button></div>
+   <div class="card-info"><div><span class="manufacturer">HONOR / SERIES</span><h3>Honor 700</h3></div><span class="card-arrow">↗</span></div><div class="card-foot"><span>EVERYDAY / BALANCED</span><button data-compare="honor">＋ ADD TO COMPARE</button></div>
+  </article>
+  <article class="device-card reveal" data-name="Huawei Osta O1 Pro" data-brand="Huawei" data-tags="mid" data-id="osta">
+   <div class="card-visual cv-cyan"><div class="card-grid"></div><span class="card-number">03 / 04</span><span class="card-class">SMART CHOICE</span><img src="assets/products/41416-main_100_0.jpg" alt="Huawei Osta O1 Pro" onerror="this.src='assets/visuals/orbital-core.svg'"><button class="inspect-btn" data-open="osta">INSPECT DEVICE <b>↗</b></button></div>
+   <div class="card-info"><div><span class="manufacturer">HUAWEI / SERIES</span><h3>Osta O1 Pro</h3></div><span class="card-arrow">↗</span></div><div class="card-foot"><span>LIGHT / CONNECTED</span><button data-compare="osta">＋ ADD TO COMPARE</button></div>
+  </article>
+  <article class="device-card reveal" data-name="Honor Choice T20" data-brand="Honor" data-tags="new" data-id="choice">
+   <div class="card-visual cv-amber"><div class="card-grid"></div><span class="card-number">04 / 04</span><span class="card-class">JUST TRANSMITTED</span><img src="assets/products/41427-main_100_0.jpg" alt="Honor Choice T20" onerror="this.src='assets/visuals/orbital-core.svg'"><button class="inspect-btn" data-open="choice">INSPECT DEVICE <b>↗</b></button></div>
+   <div class="card-info"><div><span class="manufacturer">HONOR / CHOICE</span><h3>Choice T20</h3></div><span class="card-arrow">↗</span></div><div class="card-foot"><span>CONNECTED / AUDIO</span><button data-compare="choice">＋ ADD TO COMPARE</button></div>
+  </article>
+ </div><div class="no-results" id="noResults" hidden>NO MATCH FOUND / ADJUST YOUR QUERY</div>
+</section>
+
+<section class="manifesto frame">
+ <div class="manifesto-visual"><div class="scan-ring ring-1"></div><div class="scan-ring ring-2"></div><div class="scan-ring ring-3"></div><div class="scan-cross">＋</div><span class="scan-caption">FIELD / 07.26</span></div>
+ <div class="manifesto-copy reveal"><div class="kicker"><span class="kicker-line"></span> A DIFFERENT WAY TO SEE</div><h2>Less noise.<br><span class="gradient-word">More signal.</span></h2><p>We believe great technology discovery should feel precise, calm and human. NOVA brings the details into focus — without making the interface louder than the information.</p><div class="manifesto-stats"><div><b>01</b><span>CLARITY FIRST</span></div><div><b>02</b><span>DETAILS THAT MATTER</span></div><div><b>03</b><span>DESIGNED TO MOVE</span></div></div></div>
+</section>
+
+<section class="compare-section frame" id="compare"><div class="section-head reveal"><div><div class="kicker"><span class="kicker-line"></span> CROSS-REFERENCE ENGINE</div><h2>Compare <span class="gradient-word">signals.</span></h2></div><div class="head-aside">MAKE THE DIFFERENCES VISIBLE<br><span>UP TO TWO DEVICES</span></div></div><div class="compare-console"><div class="console-top"><span><i class="live-dot"></i> COMPARISON MODULE</span><span>ENCRYPTED LOCAL SESSION / 01</span></div><div id="compareList" class="compare-list"><div class="empty-slot"><span>＋</span><b>AWAITING DEVICE INPUT</b><small>ADD TWO DEVICES FROM THE INDEX</small></div><div class="empty-slot"><span>＋</span><b>AWAITING DEVICE INPUT</b><small>ADD TWO DEVICES FROM THE INDEX</small></div></div><div class="console-bottom"><span id="compareStatus">NO ACTIVE COMPARISON</span><button id="runCompare">RUN COMPARISON <b>↗</b></button></div></div></section>
+
+<section class="archive-section frame" id="archive"><div class="archive-card reveal"><div><div class="kicker"><span class="kicker-line"></span> TRANSMISSION / JOURNAL</div><h2>Follow the <span class="gradient-word">frontier.</span></h2><p>Perspectives on design, mobile hardware and the ideas shaping what comes next.</p><a href="#signals" class="quiet-link">EXPLORE THE INDEX ↗</a></div><div class="archive-graphic"><div class="archive-orb"></div><span>FUTURE<br>IS A MOVING<br>FRAME<span class="tiny-cross">✳</span></span><small>TRANSMISSION 001—003</small></div></div></section>
+</main>
+<footer class="footer frame"><a class="brand" href="#"><img src="assets/brand/sigil.svg" alt=""><span>NOVA<span class="brand-slash">/</span></span></a><span>AN INTERFACE FOR THE CURIOUS.</span><span>© 2026 NOVA / ALL SIGNALS RESERVED</span></footer>
+
+<div class="modal-layer" id="modalLayer" hidden><section class="device-modal" role="dialog" aria-modal="true" aria-labelledby="modalName"><button class="modal-x" id="modalClose" aria-label="Close">×</button><div class="modal-image"><div class="modal-image-grid"></div><img id="modalImg" src="" alt=""></div><div class="modal-body"><div class="kicker">DEVICE DATA / OVERVIEW</div><span class="manufacturer" id="modalBrand"></span><h2 id="modalName">Device</h2><p id="modalDesc"></p><div id="modalSpecs" class="modal-specs"></div><button id="modalAdd" class="primary-btn">ADD TO COMPARISON <span>↗</span></button></div></section></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
