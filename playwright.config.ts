@@ -4,7 +4,7 @@ import { defineConfig, devices } from '@playwright/test';
 // browse-only copy that GitHub Pages serves under /<repo>. Build both first: npm run build:e2e
 const FULL = 'http://localhost:4100', PAGES = 'http://localhost:4200/nova-device-intelligence/';
 export default defineConfig({
-  testDir: 'e2e', fullyParallel: true, retries: process.env.CI ? 1 : 0, workers: process.env.CI ? 2 : 4, timeout: 40_000, reporter: process.env.CI ? [['github'], ['html', { open: 'never' }]] : 'line',
+  testDir: 'e2e', fullyParallel: true, retries: process.env.CI ? 1 : 0, workers: 2, timeout: 40_000, reporter: process.env.CI ? [['github'], ['html', { open: 'never' }]] : 'line',
   // CI uses Playwright's own browser. Locally, PW_CHANNEL=chrome uses the installed one.
   use: { trace: 'retain-on-failure', channel: process.env.PW_CHANNEL || undefined, launchOptions: { args: ['--enable-unsafe-swiftshader'] } },
   projects: [

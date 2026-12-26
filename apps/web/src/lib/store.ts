@@ -53,9 +53,10 @@ export function useStore<T>(pick: (s: State) => T): T {
 export async function refreshLive() { if (hasApi) try { set({ live: await api<Live>('GET', '/catalog/live'), liveFailed: false }); } catch { set({ liveFailed: true }); } }
 export async function refreshMe(merge = false) {
   if (!hasApi) return;
-  try {
-    const me = await api<Me>('GET', '/me');
-    set({ me });
+  let me: Me;
+  try { me = await api<Me>('GET', '/me'); } catch { if (!state.me) set({ me: { user: null } }); return; }
+  set({ me });
+  try {                                   // trouble with the saved bag must not look like being signed out
     if (!me.user) mark(false);
     else if (unsent() && !merge) { clearTimeout(syncTimer); syncTimer = setTimeout(sync, 0); }
     else {
@@ -66,7 +67,7 @@ export async function refreshMe(merge = false) {
       if (merge) for (const l of state.cart) cart.set(l.sku, Math.max(l.qty, cart.get(l.sku) ?? 0));
       set({ cart: [...cart].map(([sku, qty]) => ({ sku, qty })).slice(0, 30), wishlist: merge ? [...new Set([...remote.wishlist, ...state.wishlist])] : remote.wishlist }, merge ? 'edit' : 'load');
     }
-  } catch { set({ me: { user: null } }); }
+  } catch { /* keep this device's bag */ }
 }
 let booted = false;
 export function boot() {

@@ -17,6 +17,14 @@ for (const [w, h] of [[320, 640], [390, 844], [768, 1024], [1024, 768], [1440, 9
     for (const path of ['/', '/phones/', '/shop/iphone-18-pro/', '/help/', '/account/']) { await page.goto(path); expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), path).toBeLessThanOrEqual(0); }
   });
 }
+for (const [w, h] of [[768, 1024], [820, 1180], [960, 1000], [1024, 768], [1280, 720], [1920, 1080]] as const) {
+  test(`hero words stay off the phones at ${w} by ${h}`, async ({ page }) => {
+    await page.setViewportSize({ width: w, height: h }); await page.emulateMedia({ reducedMotion: 'reduce' }); await page.goto('/');
+    // The phones start 53% across the 16:9 picture. Work out where that lands after cropping.
+    const gap = await page.evaluate(() => { const b = document.querySelector('.hero')!.getBoundingClientRect(), wide = Math.max(b.width, b.height * 16 / 9), phones = b.left - (wide - b.width) * .78 + wide * .53; const r = document.createRange(); r.selectNodeContents(document.querySelector('.hero .on h1')!); return phones - Math.max(...[...r.getClientRects()].map((x) => x.right)); });
+    expect(gap).toBeGreaterThan(0);
+  });
+}
 test('the first view is light and steady', async ({ page }) => {
   const sizes: Record<string, number> = {}; page.on('response', async (r) => { const b = await r.body().catch(() => null); if (b) { const k = r.url().split('?')[0]!.split('.').pop()!; sizes[k] = (sizes[k] ?? 0) + b.length; } });
   await page.addInitScript(() => { const w = window as unknown as { cls: number; lcp: number }; w.cls = 0; new PerformanceObserver((l) => { for (const e of l.getEntries() as (PerformanceEntry & { value: number; hadRecentInput: boolean })[]) if (!e.hadRecentInput) w.cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); new PerformanceObserver((l) => { w.lcp = l.getEntries().at(-1)!.startTime; }).observe({ type: 'largest-contentful-paint', buffered: true }); });
