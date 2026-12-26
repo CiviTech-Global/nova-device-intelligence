@@ -1,0 +1,101 @@
+{
+  "iphone-18-pro": {
+    "burgundy": { "name": "Burgundy", "swatch": "#5a2230", "back": "#66303a", "frame": "#70363f", "logo": "#8d5560", "wall": "arcs-red" },
+    "glacier": { "name": "Glacier", "swatch": "#a9bfd8", "back": "#b4c8df", "frame": "#a8bfda", "logo": "#d5e1ee", "wall": "arcs-blue" },
+    "silver": { "name": "Silver", "swatch": "#e3e3e1", "back": "#ecebe9", "frame": "#dcdcda", "logo": "#c9c9c7", "wall": "arcs-silver" },
+    "black": { "name": "Black", "swatch": "#2b2b2d", "back": "#2a2a2c", "frame": "#38383a", "logo": "#57575a", "wall": "arcs-black" }
+  },
+  "iphone-air": {
+    "sky-blue": { "name": "Sky Blue", "swatch": "#d3e2ec", "back": "#dceaf3", "frame": "#cbdde9", "logo": "#b7ccda", "wall": "glass-blue" },
+    "light-gold": { "name": "Light Gold", "swatch": "#ece3d0", "back": "#f1ead9", "frame": "#e6d6b6", "logo": "#d5c6a5", "wall": "glass-gold" },
+    "cloud-white": { "name": "Cloud White", "swatch": "#f4f4f2", "back": "#f7f7f5", "frame": "#dfdfdf", "logo": "#d0d0cf", "wall": "glass-white" },
+    "space-black": { "name": "Space Black", "swatch": "#262628", "back": "#232325", "frame": "#3a3a3d", "logo": "#0c0c0d", "wall": "glass-black" }
+  },
+  "iphone-17": {
+    "lavender": { "name": "Lavender", "swatch": "#dfd3ea", "back": "#e5d9ef", "frame": "#cfc0dd", "logo": "#cdbcdc", "wall": "petals-lavender" },
+    "mist-blue": { "name": "Mist Blue", "swatch": "#9fb8dd", "back": "#a9c1e4", "frame": "#93add3", "logo": "#89a5cf", "wall": "petals-blue" },
+    "sage": { "name": "Sage", "swatch": "#a9b689", "back": "#b3c094", "frame": "#9dab7d", "logo": "#93a273", "wall": "petals-green" },
+    "white": { "name": "White", "swatch": "#f5f5f3", "back": "#f7f7f6", "frame": "#dadada", "logo": "#d3d3d2", "wall": "petals-white" },
+    "black": { "name": "Black", "swatch": "#353639", "back": "#323336", "frame": "#3c3d40", "logo": "#1c1c1e", "wall": "petals-black" }
+  },
+  "galaxy-s26-ultra": {
+    "cobalt-violet": { "name": "Cobalt Violet", "swatch": "#57506f", "back": "#5d5678", "frame": "#6a6384", "logo": "#8d87a5", "wall": "orbit-violet" },
+    "sky-blue": { "name": "Sky Blue", "swatch": "#b9cad9", "back": "#c0d1e0", "frame": "#b3c5d5", "logo": "#94a9bb", "wall": "orbit-blue" },
+    "white": { "name": "White", "swatch": "#efefed", "back": "#f2f2f0", "frame": "#d9d9d8", "logo": "#bdbdbc", "wall": "orbit-white" },
+    "black": { "name": "Black", "swatch": "#2a2a2c", "back": "#27272a", "frame": "#3a3a3d", "logo": "#67676b", "wall": "orbit-black" }
+  },
+  "galaxy-s26": {
+    "sky-blue": { "name": "Sky Blue", "swatch": "#b9cad9", "back": "#c0d1e0", "frame": "#b3c5d5", "logo": "#94a9bb", "wall": "orbit-blue" },
+    "cobalt-violet": { "name": "Cobalt Violet", "swatch": "#57506f", "back": "#5d5678", "frame": "#6a6384", "logo": "#8d87a5", "wall": "orbit-violet" },
+    "white": { "name": "White", "swatch": "#efefed", "back": "#f2f2f0", "frame": "#d9d9d8", "logo": "#bdbdbc", "wall": "orbit-white" },
+    "black": { "name": "Black", "swatch": "#2a2a2c", "back": "#27272a", "frame": "#3a3a3d", "logo": "#67676b", "wall": "orbit-black" }
+  },
+  "pixel-11-pro": {
+    "canyon": { "name": "Canyon", "swatch": "#dc8574", "back": "#e58c79", "frame": "#d9a08a", "logo": "#f7cfc2", "wall": "canyon" },
+    "fog": { "name": "Fog", "swatch": "#b9b8d3", "back": "#c1c0db", "frame": "#cfcfe0", "logo": "#8f8eb3", "wall": "fog" },
+    "olive": { "name": "Olive", "swatch": "#8b9180", "back": "#959b89", "frame": "#bb9a7f", "logo": "#2a2c26", "wall": "olive" },
+    "obsidian": { "name": "Obsidian", "swatch": "#2d2d2f", "back": "#29292b", "frame": "#353537", "logo": "#58585c", "wall": "obsidian" }
+  },
+  "oneplus-15": {
+    "sand-storm": { "name": "Sand Storm", "swatch": "#cfc5b8", "back": "#d6ccbf", "frame": "#c7bcae", "logo": "#3b3630", "wall": "halo-gold" },
+    "infinite-black": { "name": "Infinite Black", "swatch": "#26272a", "back": "#232427", "frame": "#303135", "logo": "#0a0a0b", "wall": "halo-black" },
+    "ultra-violet": { "name": "Ultra Violet", "swatch": "#d9cfe8", "back": "#dfd5ee", "frame": "#cdc2de", "logo": "#aa9cc4", "wall": "halo-violet" }
+  },
+  "huawei-mate-90-air": {
+    "rose-gold": { "name": "Rose Gold", "swatch": "#e2ac92", "back": "#e9b59c", "frame": "#dfa288", "logo": "#a8705a", "wall": "eclipse-gold" },
+    "moonlight-silver": { "name": "Moonlight Silver", "swatch": "#d7d8da", "back": "#dfe0e2", "frame": "#cfd0d3", "logo": "#8d8f94", "wall": "eclipse-silver" },
+    "obsidian-black": { "name": "Obsidian Black", "swatch": "#2a2a2c", "back": "#2a2a2d", "frame": "#3b3b3e", "logo": "#77777c", "wall": "eclipse-black" }
+  },
+  "honor-700": {
+    "blue": { "name": "Blue", "swatch": "#a9cdf0", "back": "#b3d5f4", "frame": "#a5c8ea", "logo": "#5b7fa6", "wall": "bloom-blue" },
+    "pink": { "name": "Pink", "swatch": "#f0b5d3", "back": "#f4bfda", "frame": "#eab0cc", "logo": "#a56486", "wall": "bloom-pink" }
+  },
+  "huawei-osta-o1-pro": {
+    "violet": { "name": "Starburst Purple", "swatch": "#6a4fc4", "back": "#6a4fc4", "frame": "#8f8ba6", "logo": "#cfc8f0", "wall": "tubes-violet" }
+  },
+  "honor-choice-t20": {
+    "orange": { "name": "Orange", "swatch": "#f59a63", "back": "#f8a26b", "frame": "#ee9660", "logo": "#8a4a22", "wall": "bubbles-orange" }
+  },
+  "ipad-pro-11": {
+    "space-black": { "name": "Space Black", "swatch": "#2e2e30", "back": "#303033", "frame": "#38383b", "logo": "#0d0d0e", "wall": "tablet-black" },
+    "silver": { "name": "Silver", "swatch": "#e3e4e5", "back": "#e0e1e3", "frame": "#d5d6d8", "logo": "#9b9ca0", "wall": "tablet-silver" }
+  },
+  "galaxy-tab-s12-plus": {
+    "gray": { "name": "Gray", "swatch": "#55575b", "back": "#5b5d61", "frame": "#606266", "logo": "#8f9195", "wall": "tablet-nebula" },
+    "silver": { "name": "Silver", "swatch": "#d9dadc", "back": "#dcdddf", "frame": "#cfd0d3", "logo": "#9a9ba0", "wall": "tablet-dawn" }
+  },
+  "apple-watch-series-12": {
+    "black": { "name": "Black", "swatch": "#1f1f21", "back": "#1f1f21", "frame": "#1c1c1e", "logo": "#1f1f21", "band": "#1d1d1f", "wall": "watch-red" },
+    "space-gray": { "name": "Space Gray", "swatch": "#6b6b70", "back": "#6b6b70", "frame": "#6e6e73", "logo": "#6b6b70", "band": "#2b2b2e", "wall": "watch-white" },
+    "light-gold": { "name": "Light Gold", "swatch": "#e8d3b5", "back": "#e8d3b5", "frame": "#ead2b0", "logo": "#e8d3b5", "band": "#f0e6d8", "wall": "watch-gold" },
+    "dark-bronze": { "name": "Dark Bronze", "swatch": "#5c463a", "back": "#5c463a", "frame": "#654a3b", "logo": "#5c463a", "band": "#4a3a33", "wall": "watch-bronze" }
+  },
+  "galaxy-watch9": {
+    "graphite": { "name": "Graphite", "swatch": "#3c3d41", "back": "#3c3d41", "frame": "#3f4044", "logo": "#3c3d41", "band": "#28292c", "wall": "gwatch-dark" },
+    "silver": { "name": "Silver", "swatch": "#d6d7da", "back": "#d6d7da", "frame": "#d2d3d6", "logo": "#d6d7da", "band": "#eceded", "wall": "gwatch-light" }
+  },
+  "airpods-pro-3": {
+    "white": { "name": "White", "swatch": "#f6f6f5", "back": "#f5f5f4", "frame": "#d8d8d8", "logo": "#c9c9c9" }
+  },
+  "galaxy-buds4-pro": {
+    "white": { "name": "White", "swatch": "#eff0f2", "back": "#f0f1f3", "frame": "#c9cbd0", "logo": "#b5b7bc" },
+    "black": { "name": "Black", "swatch": "#232426", "back": "#232427", "frame": "#56585d", "logo": "#5d5f64" }
+  },
+  "apple-40w-adapter": {
+    "white": { "name": "White", "swatch": "#f6f6f5", "back": "#f5f5f4", "frame": "#cfcfcf", "logo": "#c9c9c9" }
+  },
+  "apple-magsafe-charger": {
+    "white": { "name": "White", "swatch": "#f1f1f0", "back": "#f6f6f5", "frame": "#d3d4d6", "logo": "#c9c9c9" }
+  },
+  "apple-usb-c-cable": {
+    "white": { "name": "White", "swatch": "#f6f6f5", "back": "#f4f4f3", "frame": "#d3d4d6", "logo": "#c9c9c9" }
+  },
+  "iphone-17-silicone-case": {
+    "red": { "name": "Red", "swatch": "#a8152a", "back": "#b0172d", "frame": "#a8152a", "logo": "#c4465a", "phone": "white" },
+    "black": { "name": "Black", "swatch": "#262628", "back": "#262629", "frame": "#262628", "logo": "#48484c", "phone": "black" },
+    "stone": { "name": "Stone", "swatch": "#d2ccc4", "back": "#d6d0c8", "frame": "#d2ccc4", "logo": "#b9b2a9", "phone": "lavender" }
+  },
+  "galaxy-s26-ultra-clear-case": {
+    "clear": { "name": "Clear", "swatch": "#e9edf0", "back": "#ffffff", "frame": "#ffffff", "logo": "#bdbdbc", "phone": "cobalt-violet" }
+  }
+}
