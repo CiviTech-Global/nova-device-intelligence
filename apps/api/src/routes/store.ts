@@ -23,7 +23,6 @@ export function storeRoutes() {
         db.select({ id: t.reviews.productId, avg: avg(t.reviews.rating), n: count() }).from(t.reviews).where(eq(t.reviews.hidden, false)).groupBy(t.reviews.productId),
         db.select({ id: t.orderLines.productId, n: sql<number>`sum(${t.orderLines.qty})::int` }).from(t.orderLines).innerJoin(t.orders, eq(t.orders.id, t.orderLines.orderId)).where(and(ne(t.orders.status, 'cancelled'), ne(t.orders.status, 'awaiting_payment'))).groupBy(t.orderLines.productId),
       ]);
-      c.header('Cache-Control', 'public, max-age=15, stale-while-revalidate=60');
       return c.json({
         variants: Object.fromEntries(vs.map((v) => [v.sku, [v.price, Math.min(v.stock, 10)]])),
         ratings: Object.fromEntries(rs.map((r) => [r.id, [Math.round(Number(r.avg) * 10) / 10, r.n]])),

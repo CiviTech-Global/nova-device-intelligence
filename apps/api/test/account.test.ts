@@ -71,6 +71,7 @@ describe('the edge', () => {
   it('sends security headers and hides exact stock', async () => {
     const r = await s.client()('GET', '/catalog/live');
     expect(r.headers.get('x-frame-options')).toBe('DENY'); expect(r.headers.get('x-content-type-options')).toBe('nosniff');
+    expect(r.headers.get('cache-control')).toBe('no-store');   // a sold-out answer must show at once
     expect(r.data.variants[PHONE]).toEqual([92900, 5]);
   });
   it('refuses unsafe production settings', async () => {
